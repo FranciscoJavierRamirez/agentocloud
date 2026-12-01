@@ -7,7 +7,7 @@ titulo: "Several people decide. This helps each of them."
 tarjetas:
   - id: "operacion"
     titulo: "Operations and maintenance"
-    texto: "Stop reviewing trends by hand. The twin shows you what deviated, the most probable cause and the evidence, before it becomes a failure."
+    texto: "Predictive maintenance without reviewing trends by hand: the twin shows you what deviated, the most probable cause and the evidence, before it becomes a failure."
     imagen:
       codigo: "IMG-05"
       alt: "Operator seen from behind in a control room, facing the twin's screen."

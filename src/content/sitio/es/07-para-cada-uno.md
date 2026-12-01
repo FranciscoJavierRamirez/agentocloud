@@ -7,7 +7,7 @@ titulo: "Varias personas deciden. Esto le sirve a cada una."
 tarjetas:
   - id: "operacion"
     titulo: "Operación y mantenimiento"
-    texto: "Deje de revisar tendencias a mano. El gemelo le muestra qué se desvió, la causa más probable y la evidencia, antes de que sea una falla."
+    texto: "Mantención predictiva sin revisar tendencias a mano: el gemelo le muestra qué se desvió, la causa más probable y la evidencia, antes de que sea una falla."
     imagen:
       codigo: "IMG-05"
       alt: "Operador de espaldas en una sala de control, frente a la pantalla del gemelo."

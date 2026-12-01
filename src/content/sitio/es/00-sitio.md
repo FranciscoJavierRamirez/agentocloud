@@ -5,8 +5,8 @@ lang: es-CL
 ruta_base: /
 dir: ltr
 seo:
-  titulo: "Agento Cloud · Gemelos agénticos para el agua y la energía de la minería"
-  descripcion: "Gemelos agénticos de bombas, estanques y pozos: cuando el balance de agua o energía no cierra, dicen por qué, qué hacer y cuánto cuesta esperar."
+  titulo: "Agento Cloud · Gemelos digitales con IA para más productividad y menos riesgos"
+  descripcion: "Gemelos digitales agénticos de bombas, estanques y pozos: anticipan fallas, explican la causa y recomiendan qué hacer para aumentar la productividad y bajar costos y riesgos operacionales."
   imagen_compartir: "IMG-12"
   imagen_compartir_alt: "Agento Cloud. Busca causas, no solo muestra alarmas."
   palabras_clave:
@@ -19,7 +19,7 @@ seo:
     - "causa raíz"
 organizacion:
   nombre: "Agento Cloud"
-  descripcion: "Agento Cloud crea gemelos agénticos operacionales de bombas, estanques y pozos: agentes de inteligencia artificial que leen los datos que la operación ya tiene, encuentran la causa de cada desviación con evidencia física, recomiendan qué hacer y cuánto cuesta esperar, y miden el ahorro."
+  descripcion: "Agento Cloud crea gemelos digitales agénticos de bombas, estanques y pozos para aumentar la productividad y reducir costos y riesgos operacionales: anticipan fallas, explican la causa con evidencia, recomiendan qué hacer y cuánto cuesta esperar, y miden el ahorro."
   url: "https://agentocloud.cl"
   correo: "contacto@agentocloud.cl"
   ciudad: "Santiago, Chile"

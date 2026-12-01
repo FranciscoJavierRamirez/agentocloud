@@ -13,6 +13,8 @@ preguntas:
     respuesta: "No. Agento recomienda y una persona de su equipo aprueba. No escribe en el sistema de control."
   - pregunta: "¿Cómo sé que el diagnóstico es correcto?"
     respuesta: "Cada diagnóstico muestra su evidencia y su nivel de confianza. Los modelos se ajustan solo con aprobación, y queda registro de qué cambió y por qué."
+  - pregunta: "¿Es mantención predictiva?"
+    respuesta: "Sí, en el sentido práctico: compara cada dato con lo que debería estar pasando, avisa antes que una alarma y dice la causa probable. Hoy funciona como prototipo con datos simulados; el paso siguiente es probarlo con datos reales de una operación."
   - pregunta: "¿Ya funciona en una operación real?"
     respuesta: "Estamos buscando la primera operación. Tenemos dos prototipos funcionando sobre el mismo núcleo, y el paso siguiente es llevarlos a una faena minera."
   - pregunta: "¿Sirve para el seguimiento ambiental?"

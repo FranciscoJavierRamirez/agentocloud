@@ -5,8 +5,8 @@ lang: en
 ruta_base: /en/
 dir: ltr
 seo:
-  titulo: "Agento Cloud · Agentic twins for water and energy in mining"
-  descripcion: "Agentic twins of pumps, tanks and wells: when the water or energy balance doesn't close, they tell you why, what to do and what waiting costs."
+  titulo: "Agento Cloud · AI-powered digital twins for higher productivity and lower risks"
+  descripcion: "Agentic digital twins of pumps, tanks and wells: they anticipate failures, explain the cause and recommend what to do to raise productivity and lower operating costs and risks."
   imagen_compartir: "IMG-12"
   imagen_compartir_alt: "Agento Cloud. Looks for causes, not just alarms."
   palabras_clave:
@@ -19,7 +19,7 @@ seo:
     - "root cause"
 organizacion:
   nombre: "Agento Cloud"
-  descripcion: "Agento Cloud builds agentic operational twins of pumps, tanks and wells: artificial intelligence agents that read the data the operation already has, find the cause of each deviation with physical evidence, recommend what to do and what waiting costs, and measure the savings."
+  descripcion: "Agento Cloud builds agentic digital twins of pumps, tanks and wells to raise productivity and lower operating costs and risks: they anticipate failures, explain the cause with evidence, recommend what to do and what waiting costs, and measure the savings."
   url: "https://agentocloud.cl"
   correo: "contacto@agentocloud.cl"
   ciudad: "Santiago, Chile"

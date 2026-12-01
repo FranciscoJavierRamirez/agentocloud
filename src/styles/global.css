@@ -127,6 +127,8 @@
 .figura-gemela .capa { position: absolute; inset: 0; width: 100%; height: 100%; z-index: var(--z-capa-gemelo); overflow: visible; }
 /* El rótulo nunca pasa del borde visible de la figura (el lienzo puede ser más ancho que ella cuando se recorta). */
 .figura-gemela .rotulo-capa { position: absolute; z-index: var(--z-rotulo); max-width: min(92%, 36rem, 100cqw - 2.5rem); }
+/* Inicio en celular (1-dic-2026): con el titular de 12 palabras la placa sube y tapaba el rótulo del gemelo a medias. El anillo ya queda bajo la placa, así que el rótulo se oculta solo aquí. */
+@media (width < 48rem) { [data-escena="hero"] [data-rotulo-capa] { display: none; } }
 
 .anillo {
   fill: none;

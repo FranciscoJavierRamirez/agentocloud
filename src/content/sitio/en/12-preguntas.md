@@ -13,6 +13,8 @@ preguntas:
     respuesta: "No. Agento recommends and a person on your team approves. It doesn't write to the control system."
   - pregunta: "How do I know the diagnosis is right?"
     respuesta: "Every diagnosis shows its evidence and its confidence level. Models are adjusted only with approval, and there is a record of what changed and why."
+  - pregunta: "Is it predictive maintenance?"
+    respuesta: "Yes, in practical terms: it compares every reading with what should be happening, warns you before an alarm does and states the probable cause. Today it runs as a prototype with simulated data; the next step is to test it with real data from an operation."
   - pregunta: "Is it already working in a real operation?"
     respuesta: "We are looking for the first operation. We have two prototypes running on the same core, and the next step is to take them to a mine site."
   - pregunta: "Does it work for environmental monitoring?"
